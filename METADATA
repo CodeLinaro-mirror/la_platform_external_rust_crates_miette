@@ -1,0 +1,19 @@
+name: "miette"
+description: "Fancy diagnostic reporting library and protocol for us mere mortals who aren\'t compiler hackers."
+third_party {
+  url {
+    type: HOMEPAGE
+    value: "https://crates.io/crates/miette"
+  }
+  url {
+    type: ARCHIVE
+    value: "https://static.crates.io/crates/miette/miette-5.9.0.crate"
+  }
+  version: "5.9.0"
+  license_type: NOTICE
+  last_upgrade_date {
+    year: 2023
+    month: 6
+    day: 12
+  }
+}
